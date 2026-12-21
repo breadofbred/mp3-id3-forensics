@@ -28,7 +28,12 @@ Hashing every carved image separates the altered ones:
 | 3, 2398x2023 | 338,186 | `3931a73f...` | **New** |
 | 4, 300x300 | 19,526 | `1f8fcd15...` | **Altered copy of image 2** |
 
-Images 3 and 4 are the carriers.
+Images 3 and 4 are the carriers. JP Hide & Seek's `jpseek` recovers a file from each. The hint was two passphrases, one per image:
+
+| Carrier | Passphrase | Recovered file |
+| --- | --- | --- |
+| Image 3 | `jet` | JPEG photo of a stealth jet, 46,065 bytes |
+| Image 4 | `rich` | Text list of 20 of the world's richest people, 1,342 bytes |
 
 ## Run it
 
