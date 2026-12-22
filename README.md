@@ -4,7 +4,7 @@ Finding the images that hide data inside an MP3 file, by comparing it with a cle
 
 `pyMP3py3.py` was written by **Chet Hosmer, Python Forensics, Inc.** and was supplied with the assignment. It is included unchanged under the permission notice at the top of the file. The analysis below is mine. The two MP3 files are not included.
 
-Write-up: https://portfolio-site.mrkoala37.workers.dev/projects/mp3-forensics.html
+Write-up: https://oaklyherrington.wahoo-bonytongue.ts.net/projects/mp3-forensics.html
 
 ## Findings
 
